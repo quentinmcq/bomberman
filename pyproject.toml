@@ -12,7 +12,7 @@ license-files = ["LICENSE"]
 requires-python = ">=3.15.3"
 authors = [{ name = "Quentin Macq" }]
 keywords = ["game", "pyqt6", "bomberman"]
-dependencies = ["PyQt6>=6.12.1"]
+dependencies = ["PyQt6>=6.12.2"]
 
 [project.scripts]
 bomberman = "bomberman.__main__:main"
